@@ -27,6 +27,7 @@ python agit.py commit -m "your message"
  
 ### log
 Lists all commits with their number, message, files, date and time.
+![agit logo](log.png)
  
 ```bash
 python agit.py log
